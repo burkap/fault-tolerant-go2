@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Checkpoints, logs, and raw rollouts
+results/
+logs/
+*.pt
+*.pth
+*.ckpt
+events.out.tfevents*
+*.mp4
+*.avi
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+imgui.ini
+.vscode/
+.idea/
